@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeria Feirão Do Brás — Loja de Roupa em Campinas</title>
+<meta name="description" content="Galeria Feirão Do Brás: Loja de Roupa. Centro, Campinas. nota 4,3 no Google. endereço, horários, fotos e contato">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%23f2f2ed'%2F%3E%3Ctext%20x%3D'32'%20y%3D'41'%20font-family%3D'Georgia%2C%20serif'%20font-size%3D'26'%20font-weight%3D'700'%20fill%3D'%231e2420'%20text-anchor%3D'middle'%3EGF%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f4f0e7;--ivory-2:#ebe4d6;--sage:#89977f;--sage-2:#6c7a64;--deep:#263a33;--deep-2:#1a2a25;--clay:#bd7655;--ink:#202723;--muted:#697066;--line:rgba(32,39,35,.18);--serif:"Instrument Serif",Georgia,serif;--sans:"Instrument Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(1140px,calc(100% - 80px));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--deep);color:var(--ivory);padding:12px 18px;z-index:99}
+.skip:focus{left:20px;top:20px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--clay)}
+.eyebrow::before{content:"";width:20px;height:1px;background:var(--clay)}
+.site-header{background:var(--ivory);border-bottom:1px solid var(--line)}
+.header-inner{min-height:82px;display:flex;align-items:center;gap:32px}
+.brand{text-decoration:none;margin-right:auto;min-width:0}
+.brand strong{display:block;font-family:var(--serif);font-size:27px;font-weight:400;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand small{display:block;font-size:8.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav{display:flex;gap:26px}
+nav a{font-size:11px;font-weight:500;letter-spacing:.04em;color:var(--muted);text-decoration:none;padding:7px 0;border-bottom:1px solid transparent}
+nav a:hover{color:var(--ink);border-color:var(--clay)}
+.header-cta{background:var(--deep);color:var(--ivory);text-decoration:none;padding:12px 17px;font-size:10px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;transition:background .2s}
+.header-cta:hover{background:var(--clay)}
+.hero{padding:70px 0 0;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:58px;align-items:center}
+.hero h1{font-family:var(--serif);font-size:clamp(58px,7.2vw,96px);font-weight:400;line-height:.94;letter-spacing:-.03em;margin:16px 0 14px;max-width:11ch}
+.hero h1.long{font-size:clamp(47px,5.9vw,78px)}
+.hero-headline{font-family:var(--serif);font-size:clamp(21px,2.5vw,29px);font-weight:400;line-height:1.28;color:var(--deep);max-width:28ch;margin-bottom:12px}
+.hero-intro{font-size:14px;line-height:1.82;color:var(--muted);max-width:47ch}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:19px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--deep);color:var(--ivory);text-decoration:none;padding:13px 20px;font-size:10px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;border:1px solid var(--deep);transition:background .2s,border-color .2s}
+.btn:hover{background:var(--clay);border-color:var(--clay)}
+.link-quiet{font-size:11.5px;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(32,39,35,.4);padding-bottom:3px}
+.proof{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:21px;font-size:11px;color:var(--muted)}
+.proof .stars{color:var(--clay);font-size:10px;letter-spacing:.12em}
+.proof strong{color:var(--ink)}
+.hero-visual{position:relative;width:100%;padding:26px 0 26px 26px;min-height:470px}
+.hero-visual::before{content:"";position:absolute;inset:0 26px 0 26px;background:var(--sage)}
+.visual-frame{position:relative;aspect-ratio:4/4.5;overflow:hidden;background:var(--deep);border:1px solid rgba(32,39,35,.12)}
+.visual-frame .hero-photo,.visual-frame .hero-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.visual-frame .hero-photo{filter:saturate(.76) contrast(1.03);object-position:center}
+.visual-frame .hero-fallback{display:grid;place-items:center;background:linear-gradient(150deg,var(--sage),var(--deep));color:rgba(244,240,231,.4);font-family:var(--serif);font-size:110px}
+.visual-tag{position:absolute;right:0;bottom:0;z-index:2;background:var(--ivory);padding:13px 16px;border-left:3px solid var(--clay);max-width:210px}
+.visual-tag span{display:block;font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);font-weight:600}
+.visual-tag strong{display:block;font-family:var(--serif);font-size:16px;font-weight:400;line-height:1.25;margin-top:3px}
+.strip{background:var(--ivory-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:42px}
+.strip-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.strip-grid div{padding:14px 26px;border-right:1px solid var(--line);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.strip-grid div:first-child{padding-left:0}
+.strip-grid div:last-child{border-right:0;padding-right:0}
+.strip-grid span{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--clay);font-weight:600}
+.strip-grid p{font-size:12px;color:var(--muted)}
+.strip-grid strong{color:var(--ink);font-weight:600}
+.section{padding:88px 0}
+.welcome-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:76px;align-items:start}
+.welcome h2{font-family:var(--serif);font-size:clamp(38px,4.5vw,58px);font-weight:400;line-height:1.02;letter-spacing:-.02em;margin:12px 0 0;max-width:13ch}
+.welcome h2 em{font-style:italic;color:var(--clay)}
+.welcome-body p{font-size:14px;line-height:1.85;color:var(--muted);max-width:49ch}
+.welcome-body p+p{margin-top:13px}
+.chips{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.chips li{border:1px solid rgba(32,39,35,.22);padding:6px 9px;font-size:9.5px;color:var(--deep)}
+.services{background:var(--ivory-2);padding:84px 0}
+.services-head{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:end;margin-bottom:26px}
+.services-head h2{font-family:var(--serif);font-size:clamp(38px,4.6vw,58px);font-weight:400;line-height:1.02;letter-spacing:-.02em;margin-top:11px;max-width:12ch}
+.services-head p{font-size:13px;line-height:1.75;color:var(--muted);max-width:36ch;justify-self:end}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 34px;border-top:1px solid rgba(32,39,35,.32)}
+.service{padding:19px 0 20px;border-bottom:1px solid var(--line)}
+.service-name{font-family:var(--serif);font-size:27px;font-weight:400;line-height:1.1;letter-spacing:-.01em;margin-bottom:4px;display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.service-name::after{content:"↗";font-family:var(--sans);font-size:14px;color:var(--clay)}
+.service-desc{font-size:12.5px;line-height:1.68;color:var(--muted);max-width:38ch}
+.process{background:var(--deep);color:var(--ivory);padding:78px 0}
+.process-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:68px;align-items:start}
+.process .eyebrow{color:var(--sage)}
+.process .eyebrow::before{background:var(--sage)}
+.process h2{font-family:var(--serif);font-size:clamp(36px,4.3vw,54px);font-weight:400;line-height:1.02;margin-top:11px;max-width:11ch}
+.process-head p{font-size:12.5px;line-height:1.75;color:rgba(244,240,231,.55);max-width:31ch;margin-top:14px}
+.steps{list-style:none;padding:0;margin:0;position:relative}
+.steps::before{content:"";position:absolute;left:20px;top:13px;bottom:18px;width:1px;background:rgba(244,240,231,.22)}
+.step{position:relative;padding:0 0 26px 50px}
+.step:last-child{padding-bottom:0}
+.step-num{position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;border:1px solid rgba(244,240,231,.35);background:var(--deep);color:var(--sage);display:grid;place-items:center;font-size:10px;font-weight:600}
+.step h3{font-family:var(--serif);font-size:23px;font-weight:400;line-height:1.2;margin:5px 0 3px}
+.step p{font-size:12.5px;line-height:1.7;color:rgba(244,240,231,.58);max-width:42ch}
+.about{padding:82px 0}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:start}
+.about h2{font-family:var(--serif);font-size:clamp(36px,4.4vw,56px);font-weight:400;line-height:1.03;letter-spacing:-.02em;margin:12px 0 0;max-width:15ch}
+.about h2 em{font-style:italic;color:var(--sage-2)}
+.about-body p{font-size:14px;line-height:1.85;color:var(--muted);max-width:48ch}
+.about-body p+p{margin-top:13px}
+.reviews{background:var(--sage);padding:80px 0}
+.reviews-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:26px}
+.reviews-head .eyebrow{color:var(--ivory)}
+.reviews-head .eyebrow::before{background:var(--ivory)}
+.reviews-head h2{font-family:var(--serif);font-size:clamp(36px,4.3vw,54px);font-weight:400;line-height:1.02;letter-spacing:-.02em;margin-top:11px;max-width:13ch;color:var(--ivory)}
+.reviews-note{font-size:11px;line-height:1.6;color:rgba(244,240,231,.7);max-width:24ch;text-align:right}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.review{margin:0;padding:20px 28px 0;border-top:1px solid rgba(244,240,231,.45)}
+.review:first-child{padding-left:0}
+.review+.review{border-left:1px solid rgba(244,240,231,.25)}
+.review-stars{color:var(--ivory);font-size:10px;letter-spacing:.12em}
+.review-text{margin:10px 0 16px}
+.review-text p{font-family:var(--serif);font-size:18px;line-height:1.5;color:rgba(244,240,231,.95)}
+.review-by{display:flex;align-items:center;gap:8px;font-size:10px;color:rgba(244,240,231,.75)}
+.review-avatar{width:27px;height:27px;border-radius:50%;background:var(--deep);color:var(--ivory);display:grid;place-items:center;font-family:var(--serif);font-size:11px;flex:none}
+.review-by strong{display:block;font-weight:600;font-size:10px;color:var(--ivory)}
+.review-by small{display:block;font-size:9.5px;color:rgba(244,240,231,.6)}
+.visit{padding:0 0 88px}
+.visit-panel{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:var(--ivory)}
+.visit-col{padding:34px 36px}
+.visit-col:first-child{border-right:1px solid var(--line)}
+.visit h2{font-family:var(--serif);font-size:33px;font-weight:400;line-height:1.1;margin:10px 0 14px}
+.hours-table{width:100%;border-collapse:collapse;font-size:12.5px}
+.hours-table th,.hours-table td{padding:8px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+.hours-table td{text-align:right;color:var(--muted)}
+.hours-table tr.is-today th,.hours-table tr.is-today td{color:var(--ink);font-weight:600}
+.today-tag{display:inline-block;margin-left:5px;color:var(--clay);font-size:8px;letter-spacing:.1em;text-transform:uppercase;vertical-align:1px}
+.address-line{font-family:var(--serif);font-size:24px;font-weight:400;line-height:1.3;margin:0 0 10px;max-width:24ch}
+.visit-col p{font-size:12.5px;line-height:1.7;color:var(--muted);max-width:35ch}
+.visit-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.btn-ghost{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(32,39,35,.35);color:var(--ink);text-decoration:none;padding:10px 14px;font-size:9px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;transition:background .2s,color .2s}
+.btn-ghost:hover{background:var(--deep);color:var(--ivory)}
+.faq{padding:0 0 86px}
+.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:68px;align-items:start}
+.faq h2{font-family:var(--serif);font-size:clamp(34px,4vw,50px);font-weight:400;line-height:1.03;letter-spacing:-.02em;margin-top:10px;max-width:10ch}
+.faq-list{border-top:1px solid rgba(32,39,35,.35)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 0;font-size:13px;font-weight:600}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-mark{width:11px;height:11px;position:relative;flex:none}
+.faq-mark::before,.faq-mark::after{content:"";position:absolute;background:var(--clay);left:0;top:5px;width:11px;height:1px}
+.faq-mark::after{transform:rotate(90deg);transition:transform .2s}
+.faq-item[open] .faq-mark::after{transform:rotate(0)}
+.faq-item p{font-size:12.5px;line-height:1.75;color:var(--muted);padding:0 26px 19px 0;max-width:60ch}
+.cta{background:var(--clay);color:var(--ivory);padding:64px 0}
+.cta-grid{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.cta h2{font-family:var(--serif);font-size:clamp(40px,5vw,68px);font-weight:400;line-height:1;letter-spacing:-.02em;max-width:14ch}
+.cta p{margin-top:11px;font-size:12.5px;line-height:1.65;color:rgba(244,240,231,.8);max-width:38ch}
+.cta .btn{background:var(--deep);border-color:var(--deep);color:var(--ivory);flex:none}
+.cta .btn:hover{background:var(--ivory);border-color:var(--ivory);color:var(--deep)}
+footer{background:var(--deep);color:rgba(244,240,231,.45);padding:26px 0;font-size:10.5px}
+.footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer-grid strong{display:block;font-family:var(--serif);font-size:15px;font-weight:400;color:var(--ivory);margin-bottom:3px}
+@media(max-width:980px){
+.wrap{width:calc(100% - 48px)}
+.header-inner{min-height:74px;gap:18px}
+nav{display:none}
+.hero{padding-top:46px}
+.hero-grid{grid-template-columns:1fr;gap:40px}
+.hero-visual{max-width:500px;min-height:0;margin:0 auto}
+.strip-grid{grid-template-columns:1fr}
+.strip-grid div{padding:11px 0;border-right:0;border-bottom:1px solid var(--line)}
+.strip-grid div:last-child{border-bottom:0}
+.welcome-grid,.services-head,.process-grid,.about-grid,.faq-grid{grid-template-columns:1fr;gap:30px}
+.services-head p{justify-self:start}
+.service-grid{grid-template-columns:1fr}
+.steps::before{left:19px}
+.reviews-head{display:block}
+.reviews-note{text-align:left;margin-top:10px}
+.review-grid{grid-template-columns:1fr;gap:20px}
+.review{padding:18px 0 0}
+.review+.review{border-left:0}
+.visit-panel{grid-template-columns:1fr}
+.visit-col:first-child{border-right:0;border-bottom:1px solid var(--line)}
+.cta-grid{display:block}
+.cta .btn{margin-top:24px}
+}
+@media(max-width:640px){
+.wrap{width:calc(100% - 32px)}
+.hero h1{font-size:47px}
+.hero h1.long{font-size:39px}
+.hero-headline{font-size:20px}
+.hero-visual{padding:18px 0 18px 18px}
+.hero-visual::before{inset:0 18px 0 18px}
+.visual-tag{padding:10px 12px;max-width:180px}
+.brand strong{font-size:22px}
+.header-cta{padding:9px 11px;font-size:8px}
+.section,.services,.reviews,.faq{padding:60px 0}
+.process,.about,.cta{padding:52px 0}
+.visit{padding-bottom:60px}
+.visit-col{padding:24px 20px}
+.footer-grid{display:block}
+.footer-grid>div+div{margin-top:13px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<style id="gm-extra-style">
+
+.gmx{--g-bg:#f2f2ed;--g-ink:#1e2420;--g-muted:#6c6153;--g-line:rgba(30,30,25,.16);--g-card:#fff;--g-muted:color-mix(in srgb, #1e2420 62%, #f2f2ed);--g-line:color-mix(in srgb, #1e2420 16%, #f2f2ed);--g-card:color-mix(in srgb, #f2f2ed 92%, #1e2420);background:var(--g-bg);color:var(--g-ink);padding:clamp(64px,8vw,106px) 0;border-top:1px solid var(--g-line);font-family:var(--sans,var(--body,Arial,sans-serif));line-height:1.6}
+.gmx+.gmx{padding-top:clamp(42px,5vw,70px)}
+.gmx-wrap{width:min(1180px,calc(100% - 80px));margin:0 auto;min-width:0}
+.gmx-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px 64px;align-items:end;margin-bottom:34px}
+.gmx-kicker{grid-column:1/-1;margin:0;color:var(--g-muted);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.gmx-head h2{margin:0;font-family:var(--serif,var(--display,Georgia,serif));font-size:clamp(32px,4.2vw,58px);line-height:1.02;letter-spacing:-.035em;font-weight:500;max-width:16ch}
+.gmx-head>p:last-child{margin:0;color:var(--g-muted);font-size:14px;line-height:1.7;max-width:48ch;justify-self:end}
+.gmx-gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.gmx-shot{margin:0;min-width:0;background:var(--g-card);border:1px solid var(--g-line);box-shadow:0 12px 30px rgba(20,18,14,.05);overflow:hidden}
+.gmx-shot:only-child{max-width:780px}
+.gmx-shot a{display:block;background:color-mix(in srgb,var(--g-ink) 6%,var(--g-bg));overflow:hidden}
+.gmx-shot img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.gmx-shot a:hover img{transform:scale(1.035)}
+.gmx-shot figcaption{padding:11px 13px 12px;font-size:11px;line-height:1.45;color:var(--g-muted);border-top:1px solid var(--g-line)}
+.gmx-source{margin:20px 0 0;font-size:10px;line-height:1.6;color:var(--g-muted);letter-spacing:.01em}
+.gmx-data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.gmx-card{background:var(--g-card);border:1px solid var(--g-line);padding:22px 22px 24px;min-width:0}
+.gmx-card-wide{grid-column:1/-1}
+.gmx-card h3{margin:0 0 16px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--g-muted);font-family:inherit}
+.gmx-card h4{margin:16px 0 8px;font-size:12px;letter-spacing:.02em;font-weight:700}
+.gmx-card h4:first-child{margin-top:0}
+.gmx-copy{margin:0;font-size:14px;line-height:1.75;color:color-mix(in srgb,var(--g-ink) 84%,var(--g-bg));white-space:pre-line}.gmx-card-wide .gmx-copy{max-width:78ch}
+.gmx-tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:0}
+.gmx-tags li{font-size:11px;line-height:1.35;padding:7px 10px;border:1px solid var(--g-line);border-radius:999px;color:var(--g-ink);background:color-mix(in srgb,var(--g-bg) 85%,var(--g-ink))}
+.gmx-rows{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.gmx-rows li{display:flex;justify-content:space-between;gap:18px;align-items:baseline;font-size:13px;border-bottom:1px solid var(--g-line);padding-bottom:9px}
+.gmx-rows li:last-child{border-bottom:0;padding-bottom:0}
+.gmx-rows li>span{color:var(--g-muted);min-width:74px}
+.gmx-rows a,.gmx-link{color:var(--g-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;font-weight:600;overflow-wrap:anywhere}
+.gmx-actions{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:12px}
+.gmx-hours{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+.gmx-hours li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--g-line);font-size:12px}
+.gmx-hours li span{color:var(--g-muted)}
+.gmx-hours li strong{font-weight:600;text-align:right}
+.gmx-hours .is-today{color:var(--g-ink)}
+.gmx-hours .is-today span{color:var(--g-ink);font-weight:700}
+.gmx-hours .is-closed strong{font-weight:400;color:var(--g-muted)}
+.gmx-rating{display:flex;gap:22px;align-items:baseline;flex-wrap:wrap;margin-bottom:15px}
+.gmx-rating>div{display:flex;flex-direction:column;gap:2px}
+.gmx-rating strong{font-family:var(--serif,var(--display,Georgia,serif));font-size:44px;line-height:1;font-weight:500}
+.gmx-stars{color:var(--g-ink);font-size:11px;letter-spacing:.1em}
+.gmx-rating p{margin:0;color:var(--g-muted);font-size:12px}
+.gmx-bars{list-style:none;margin:0;padding:0;display:grid;gap:7px;max-width:560px}
+.gmx-bars li{display:grid;grid-template-columns:72px minmax(0,1fr) 30px;gap:10px;align-items:center;font-size:11px;color:var(--g-muted)}
+.gmx-bar-track{height:5px;background:color-mix(in srgb,var(--g-ink) 10%,var(--g-bg));border-radius:999px;overflow:hidden;display:block}
+.gmx-bar-fill{display:block;height:100%;background:var(--g-ink);border-radius:999px}
+.gmx-bar-count{text-align:right;font-variant-numeric:tabular-nums}
+.gmx-about-group+.gmx-about-group{margin-top:16px;border-top:1px solid var(--g-line);padding-top:14px}
+.gmx-price{font-family:var(--serif,var(--display,Georgia,serif));font-size:30px;line-height:1;margin:0 0 8px}
+.gmx-note{font-size:11px;color:var(--g-muted);margin:0}
+.gmx-fold,.gmx-technical{margin-top:14px;border-top:1px solid var(--g-line);padding-top:14px}
+.gmx-fold summary,.gmx-technical summary{cursor:pointer;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--g-muted);list-style-position:outside}
+.gmx-fold[open] summary,.gmx-technical[open] summary{margin-bottom:14px}
+.gmx-popular{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.gmx-popular-day h4{margin:0 0 7px;font-size:11px;color:var(--g-muted);text-transform:uppercase;letter-spacing:.08em}
+.gmx-popular-day ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.gmx-popular-day li{display:grid;grid-template-columns:32px minmax(0,1fr) 34px;gap:7px;align-items:center;font-size:11px;color:var(--g-muted)}
+.gmx-popular-day b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.gmx-technical dl{display:grid;grid-template-columns:minmax(110px,180px) minmax(0,1fr);gap:8px 20px;margin:0;font-size:11px}
+.gmx-technical dt{color:var(--g-muted)}
+.gmx-technical dd{margin:0;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px}
+.gmx-technical dd a{overflow-wrap:anywhere}
+.review-text p{white-space:pre-line}
+@media (max-width:860px){.gmx-head{grid-template-columns:1fr;gap:12px}.gmx-head>p:last-child{justify-self:start}.gmx-wrap{width:min(1180px,calc(100% - 48px))}.gmx-hours{grid-template-columns:1fr}}
+@media (max-width:600px){.gmx{padding:54px 0}.gmx-wrap{width:calc(100% - 32px)}.gmx-gallery-grid{grid-template-columns:1fr}.gmx-shot:only-child{max-width:none}.gmx-card{padding:18px}.gmx-data-grid{grid-template-columns:1fr}.gmx-card-wide{grid-column:auto}.gmx-popular{grid-template-columns:1fr}.gmx-rating strong{font-size:38px}.gmx-hours li{font-size:11px}.gmx-technical dl{grid-template-columns:1fr;gap:2px}.gmx-technical dd{margin-bottom:7px}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#inicio"><strong>Galeria Feirão Do Brás</strong><small>Loja de Roupa · Centro, Campinas</small></a>
+    <nav aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Como funciona</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#visita">Contato</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5519998802167" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Loja de Roupa · Campinas</p>
+      <h1 class="">Galeria Feirão Do Brás</h1>
+      <p class="hero-headline">Perto de você, do jeito que você precisa.</p>
+      <p class="hero-intro">Galeria Feirão Do Brás atende em Centro, Campinas com atenção no atendimento e informação clara para você resolver o que precisa.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/5519998802167" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="link-quiet" href="#servicos">Ver serviços</a>
+      </div>
+      <p class="proof"><span class="stars" aria-hidden="true">★★★★☆</span> <strong>4,3</strong> no Google <span aria-hidden="true">·</span> 1064 avaliações</p>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-frame"><img class="hero-photo" src="assets/foto-1.jpg" alt="Galeria Feirão Do Brás — Loja de Roupa em Campinas" loading="eager" decoding="async"></div>
+      <div class="visual-tag"><span>Onde fica</span><strong>Centro, Campinas</strong></div>
+    </div>
+  </div>
+</section>
+<div class="strip">
+  <div class="wrap strip-grid">
+    <div><span>Hoje</span><p><strong>09:00–19:00</strong></p></div>
+    <div><span>Onde</span><p>Centro, Campinas</p></div>
+    <div><span>No Google</span><p><strong>4,3</strong> · 1064 avaliações</p></div>
+  </div>
+</div>
+<section class="section welcome" id="sobre">
+  <div class="wrap welcome-grid">
+    <div><p class="eyebrow">Sobre</p><h2>Conversa direta, do começo ao <em>fim.</em></h2></div>
+    <div class="welcome-body">
+      <p>Um atendimento direto, sem complicação: você explica o que precisa, a equipe combina os detalhes e o serviço acontece com clareza.</p>
+      <p>Estamos em Centro, Campinas. Se ficou alguma dúvida, chame no WhatsApp — a conversa começa por ali.</p>
+      <ul class="chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul>
+    </div>
+  </div>
+</section>
+<section class="services" id="servicos">
+  <div class="wrap">
+    <div class="services-head">
+      <div><p class="eyebrow">O que fazemos</p><h2>Um jeito simples de resolver.</h2></div>
+      <p>Da primeira conversa ao acompanhamento, cada etapa é combinada antes de começar.</p>
+    </div>
+    <div class="service-grid"><article class="service"><h3 class="service-name">Atendimento</h3><p class="service-desc">Fale com a equipe pelo WhatsApp e conte o que você precisa.</p></article><article class="service"><h3 class="service-name">Combinação</h3><p class="service-desc">Alinhe valores, prazos e detalhes antes de começar.</p></article><article class="service"><h3 class="service-name">Acompanhamento</h3><p class="service-desc">A equipe orienta o próximo passo e fica à disposição.</p></article></div>
+  </div>
+</section>
+<section class="process" id="processo">
+  <div class="wrap process-grid">
+    <div><p class="eyebrow">Como funciona</p><h2>Sem mistério.</h2><p>Três passos para entender o que você precisa e combinar o atendimento.</p></div>
+    <ol class="steps"><li class="step"><span class="step-num" aria-hidden="true">01</span><div class="step-body"><h3>Fale com a equipe</h3><p>Conte o que você precisa pelo WhatsApp e tire as primeiras dúvidas.</p></div></li><li class="step"><span class="step-num" aria-hidden="true">02</span><div class="step-body"><h3>Combine os detalhes</h3><p>Alinhe valores, prazos e o que será feito antes de começar.</p></div></li><li class="step"><span class="step-num" aria-hidden="true">03</span><div class="step-body"><h3>Resolva o que precisa</h3><p>A equipe acompanha o atendimento e orienta o próximo passo.</p></div></li></ol>
+  </div>
+</section>
+<section class="about" id="sobre-nos">
+  <div class="wrap about-grid">
+    <div><p class="eyebrow">O atendimento</p><h2>Clareza em cada <em>etapa.</em></h2></div>
+    <div class="about-body">
+      <p>O atendimento começa com uma conversa simples: o que você precisa, o que já tentou e o que espera resolver. A partir disso, a equipe monta o caminho.</p>
+      <p>A ideia é que você saiba o que está sendo feito e por quê. A equipe responde, explica e acompanha o que foi combinado — do primeiro contato ao fim.</p>
+    </div>
+  </div>
+</section>
+<section class="reviews" id="avaliacoes">
+  <div class="wrap">
+    <div class="reviews-head">
+      <div><p class="eyebrow">Quem já passou por aqui</p><h2>O que dizem do atendimento.</h2></div>
+      <p class="reviews-note">Avaliações públicas de clientes no Google. Cada uma é de quem passou por aqui.</p>
+    </div>
+    <div class="review-grid"><figure class="review"><div class="review-stars" aria-label="1 de 5">★☆☆☆☆</div><blockquote class="review-text"><p>&ldquo;Ni guem atende telefone fornecido. As vezes quando vc liga, cai uma gravação dizendo que o número não existe. Muita vezes a gente wuer falar na loja antes de ir!&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">MT</span><span><strong>Maria Thereza Aparecida maciel Maciel</strong><small>5 meses atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;Muito quente e vendedores desesperados. Local sem espaço.&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">AM</span><span><strong>Anderson Marques</strong><small>Editado 3 meses atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="3 de 5">★★★☆☆</div><blockquote class="review-text"><p>&ldquo;Ótimo custo-benefício!&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">HR</span><span><strong>Helen Reis</strong><small>um mês atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;Bem localizado próximo ao principal terminal de ônibus e fora da muvuca só centro. Pra quem quer comprar roupa barata é um bom lugar só pesquisar comprei roupas pra minha filha na Lily Kids no Box 74 muito bom atendimento&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">GS</span><span><strong>Gilberto de Souza</strong><small>6 anos atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="4 de 5">★★★★☆</div><blockquote class="review-text"><p>&ldquo;Do jeito q eu gosto..kkk produtos bom bonito e barato. Vale a pena . Eu recomendo uma passada lá. Ambiente seguro e confortável.&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">LA</span><span><strong>luiz antonio</strong><small>um ano atrás</small></span></figcaption></figure></div>
+  </div>
+</section>
+<section class="visit" id="visita">
+  <div class="wrap visit-panel">
+    <div class="visit-col">
+      <p class="eyebrow">Funcionamento</p>
+      <h2>Horários da semana.</h2>
+      <table class="hours-table"><tbody><tr class=""><th scope="row">Segunda-feira</th><td>09:00–19:00</td></tr><tr class=""><th scope="row">Terça-feira</th><td>09:00–19:00</td></tr><tr class=""><th scope="row">Quarta-feira</th><td>09:00–19:00</td></tr><tr class=""><th scope="row">Quinta-feira</th><td>09:00–19:00</td></tr><tr class="is-today"><th scope="row">Sexta-feira <span class="today-tag">hoje</span></th><td>09:00–19:00</td></tr><tr class=""><th scope="row">Sábado</th><td>09:00–20:00</td></tr><tr class=" is-closed"><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table>
+    </div>
+    <div class="visit-col">
+      <p class="eyebrow">Onde fica</p>
+      <h2>Venha conversar.</h2>
+      <p class="address-line">Galeria Feirão Do Brás, R. José Paulino, 781, Centro, Campinas - SP, 13013-001</p>
+      <p>Estamos em Centro, Campinas. Chame no WhatsApp para combinar um horário ou tirar uma dúvida.</p>
+      <div class="visit-actions">
+        <a class="btn" href="https://wa.me/5519998802167" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn-ghost" href="https://www.google.com/maps/place/Galeria+Feir%C3%A3o+Do+Br%C3%A1s/@-22.9076311,-47.0603246,17z/data=!3m1!4b1!4m6!3m5!1s0x94c8c9bf5dcbbcbf:0x9c3df436b6ecb10d!8m2!3d-22.9076311!4d-47.0603246!16s%2Fg%2F11ghw7rfz1?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no mapa</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="faq">
+  <div class="wrap faq-grid">
+    <div><p class="eyebrow">Antes de começar</p><h2>Dúvidas frequentes.</h2></div>
+    <div class="faq-list"><details class="faq-item"><summary><span>Qual o horário de funcionamento?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>Os horários da semana estão nesta página. Para confirmar feriados, chame no WhatsApp.</p></details><details class="faq-item"><summary><span>Como chegar?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>O endereço e o mapa estão nesta página.</p></details><details class="faq-item"><summary><span>Como falar com a equipe?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>Chame no WhatsApp ou ligue para o número desta página.</p></details></div>
+  </div>
+</section>
+<section class="gmx gmx-gallery" id="fotos" aria-labelledby="gmx-fotos-title"><div class="gmx-wrap"><div class="gmx-head"><p class="gmx-kicker">Google Maps · 9 fotos</p><h2 id="gmx-fotos-title">O lugar em imagens.</h2><p>Todas as fotos públicas que o perfil do Google Maps expõe para Galeria Feirão Do Brás, incluindo imagens de avaliações quando existem.</p></div><div class="gmx-gallery-grid"><figure class="gmx-shot"><a href="assets/foto-1.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 1 em tamanho maior"><img src="assets/foto-1.jpg" alt="Galeria Feirão Do Brás — Foto principal do perfil no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto principal do perfil no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-2.png" target="_blank" rel="noopener" aria-label="Abrir foto 2 em tamanho maior"><img src="assets/foto-2.png" alt="Galeria Feirão Do Brás — Foto de Maria Thereza Aparecida maciel Maciel no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Maria Thereza Aparecida maciel Maciel no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-3.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 3 em tamanho maior"><img src="assets/foto-3.jpg" alt="Galeria Feirão Do Brás — Foto de Anderson Marques no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Anderson Marques no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-4.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 4 em tamanho maior"><img src="assets/foto-4.jpg" alt="Galeria Feirão Do Brás — Foto de Helen Reis no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Helen Reis no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-5.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 5 em tamanho maior"><img src="assets/foto-5.jpg" alt="Galeria Feirão Do Brás — Foto de Gilberto de Souza no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Gilberto de Souza no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-6.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 6 em tamanho maior"><img src="assets/foto-6.jpg" alt="Galeria Feirão Do Brás — Foto de Gilberto de Souza no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Gilberto de Souza no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-7.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 7 em tamanho maior"><img src="assets/foto-7.jpg" alt="Galeria Feirão Do Brás — Foto de Gilberto de Souza no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Gilberto de Souza no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-8.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 8 em tamanho maior"><img src="assets/foto-8.jpg" alt="Galeria Feirão Do Brás — Foto de Gilberto de Souza no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Gilberto de Souza no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-9.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 9 em tamanho maior"><img src="assets/foto-9.jpg" alt="Galeria Feirão Do Brás — Foto de Gilberto de Souza no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Gilberto de Souza no Google Maps</figcaption></figure></div><p class="gmx-source">Fotos públicas do perfil no Google Maps. Clique para abrir cada imagem.</p></div></section><section class="gmx gmx-data" id="ficha-google" aria-labelledby="gmx-data-title"><div class="gmx-wrap"><div class="gmx-head"><p class="gmx-kicker">Ficha pública · Google Maps</p><h2 id="gmx-data-title">Tudo o que o Google mostra sobre este lugar.</h2><p>Reunimos as informações públicas do perfil: contato, endereço, horários, categorias, comodidades, reputação, links e dados de localização. Campos vazios simplesmente não aparecem.</p></div><div class="gmx-data-grid"><article class="gmx-card gmx-card-wide"><h3>Localização completa</h3><p class="gmx-copy">Galeria Feirão Do Brás, R. José Paulino, 781, Centro, Campinas - SP, 13013-001</p><ul class="gmx-tags"><li>Plus Code: 3WRQ+WV Centro, Campinas - SP</li><li>-22.907631, -47.060325</li></ul><div class="gmx-actions"><a class="gmx-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=-22.9076311%2C-47.0603246" target="_blank" rel="noopener">Traçar rota</a><a class="gmx-link" href="https://www.google.com/maps/place/Galeria+Feir%C3%A3o+Do+Br%C3%A1s/@-22.9076311,-47.0603246,17z/data=!3m1!4b1!4m6!3m5!1s0x94c8c9bf5dcbbcbf:0x9c3df436b6ecb10d!8m2!3d-22.9076311!4d-47.0603246!16s%2Fg%2F11ghw7rfz1?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a></div></article><article class="gmx-card "><h3>Contato</h3><ul class="gmx-rows"><li><span>Telefone</span><a href="tel:+5519998802167">(19) 99880-2167</a></li><li><span>WhatsApp</span><a href="https://wa.me/5519998802167" target="_blank" rel="noopener">Conversar</a></li></ul></article><article class="gmx-card "><h3>Categorias no Google</h3><ul class="gmx-tags"><li>Loja de Roupa</li></ul></article><article class="gmx-card gmx-card-wide"><h3>Horários da semana</h3><ul class="gmx-hours"><li class=""><span>Segunda-feira</span><strong>09:00–19:00</strong></li><li class=""><span>Terça-feira</span><strong>09:00–19:00</strong></li><li class=""><span>Quarta-feira</span><strong>09:00–19:00</strong></li><li class=""><span>Quinta-feira</span><strong>09:00–19:00</strong></li><li class="is-today"><span>Sexta-feira · hoje</span><strong>09:00–19:00</strong></li><li class=""><span>Sábado</span><strong>09:00–20:00</strong></li><li class=" is-closed"><span>Domingo</span><strong>Fechado</strong></li></ul></article><article class="gmx-card gmx-card-wide"><h3>Reputação no Google</h3><div class="gmx-rating"><div><strong>4,3</strong><span class="gmx-stars" aria-hidden="true">★★★★☆</span></div><p>1064 avaliações públicas · média 4,3.</p></div><ul class="gmx-bars"><li><span class="gmx-bar-label">5 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:60%"></span></span><span class="gmx-bar-count">640</span></li><li><span class="gmx-bar-label">4 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:19%"></span></span><span class="gmx-bar-count">200</span></li><li><span class="gmx-bar-label">3 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:14%"></span></span><span class="gmx-bar-count">152</span></li><li><span class="gmx-bar-label">2 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:4%"></span></span><span class="gmx-bar-count">41</span></li><li><span class="gmx-bar-label">1 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:3%"></span></span><span class="gmx-bar-count">31</span></li></ul><div class="gmx-actions"><a class="gmx-link" href="https://www.google.com/maps/place/Galeria+Feir%C3%A3o+Do+Br%C3%A1s/@-22.9076311,-47.0603246,17z/data=!3m1!4b1!4m6!3m5!1s0x94c8c9bf5dcbbcbf:0x9c3df436b6ecb10d!8m2!3d-22.9076311!4d-47.0603246!16s%2Fg%2F11ghw7rfz1?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ler todas no Google</a></div></article><article class="gmx-card gmx-card-wide"><h3>Comodidades, serviços e acessibilidade</h3><div class="gmx-about-group"><h4>Acessibilidade</h4><ul class="gmx-tags"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul></div></article></div><details class="gmx-technical"><summary>Dados técnicos do perfil público</summary><dl><dt>Plus Code</dt><dd>3WRQ+WV Centro, Campinas - SP</dd><dt>Coordenadas</dt><dd>-22.907631, -47.060325</dd><dt>Place ID</dt><dd>ChIJv7zLXb_JyJQRDbHstjb0PZw</dd><dt>CID</dt><dd>11258423159330484493</dd><dt>Data ID</dt><dd>0x94c8c9bf5dcbbcbf:0x9c3df436b6ecb10d</dd><dt>Fuso horário</dt><dd>America/Sao_Paulo</dd><dt>Perfil do proprietário</dt><dd>Galeria Feirão Do Brás (proprietário)</dd></dl></details><p class="gmx-source">Fonte: perfil público no Google Maps, consultado em 11/12/2026. Informações e fotos podem ser atualizadas pelo Google ou pelos proprietários.</p></div></section>
+<section class="cta">
+  <div class="wrap cta-grid">
+    <div><h2>Vamos resolver o que você precisa.</h2><p>Chame no WhatsApp, conte o que procura e a equipe explica o próximo passo.</p></div>
+    <a class="btn" href="https://wa.me/5519998802167" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div><strong>Galeria Feirão Do Brás</strong>Loja de Roupa · Centro, Campinas</div>
+    <div>Galeria Feirão Do Brás, R. José Paulino, 781, Centro, Campinas - SP, 13013-001</div>
+    <div>© 2026 · Dados públicos do Google Maps</div>
+  </div>
+</footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Galeria Feirão Do Brás","description":"Galeria Feirão Do Brás: Loja de Roupa. Centro, Campinas. nota 4,3 no Google. endereço, horários, fotos e contato","telephone":"(19) 99880-2167","address":{"@type":"PostalAddress","streetAddress":"Galeria Feirão Do Brás, R. José Paulino, 781","addressLocality":"Campinas","addressRegion":"SP","postalCode":"13013-001","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":4.3,"reviewCount":1064},"image":["assets/foto-1.jpg","assets/foto-2.png","assets/foto-3.jpg","assets/foto-4.jpg","assets/foto-5.jpg","assets/foto-6.jpg","assets/foto-7.jpg","assets/foto-8.jpg","assets/foto-9.jpg"],"geo":{"@type":"GeoCoordinates","latitude":-22.9076311,"longitude":-47.0603246},"hasMap":"https://www.google.com/maps/place/Galeria+Feir%C3%A3o+Do+Br%C3%A1s/@-22.9076311,-47.0603246,17z/data=!3m1!4b1!4m6!3m5!1s0x94c8c9bf5dcbbcbf:0x9c3df436b6ecb10d!8m2!3d-22.9076311!4d-47.0603246!16s%2Fg%2F11ghw7rfz1?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D","sameAs":["https://www.google.com/maps/place/Galeria+Feir%C3%A3o+Do+Br%C3%A1s/@-22.9076311,-47.0603246,17z/data=!3m1!4b1!4m6!3m5!1s0x94c8c9bf5dcbbcbf:0x9c3df436b6ecb10d!8m2!3d-22.9076311!4d-47.0603246!16s%2Fg%2F11ghw7rfz1?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D"],"identifier":["ChIJv7zLXb_JyJQRDbHstjb0PZw","11258423159330484493","0x94c8c9bf5dcbbcbf:0x9c3df436b6ecb10d"],"knowsAbout":["Loja de Roupa"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Entrada com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Monday","opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Tuesday","opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Wednesday","opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Thursday","opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Friday","opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Saturday","opens":"09:00","closes":"20:00"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"Maria Thereza Aparecida maciel Maciel"},"reviewRating":{"@type":"Rating","ratingValue":1,"bestRating":5,"worstRating":1},"reviewBody":"Ni guem atende telefone fornecido. As vezes quando vc liga, cai uma gravação dizendo que o número não existe. Muita vezes a gente wuer falar na loja antes de ir!","datePublished":"2026-06-16T15:36:40.739696Z"},{"@type":"Review","author":{"@type":"Person","name":"Anderson Marques"},"reviewRating":{"@type":"Rating","ratingValue":5,"bestRating":5,"worstRating":1},"reviewBody":"Muito quente e vendedores desesperados. Local sem espaço.","datePublished":"2026-06-03T23:53:37.104625Z"},{"@type":"Review","author":{"@type":"Person","name":"Helen Reis"},"reviewRating":{"@type":"Rating","ratingValue":3,"bestRating":5,"worstRating":1},"reviewBody":"Ótimo custo-benefício!","datePublished":"2026-10-21T07:26:22.341248Z"},{"@type":"Review","author":{"@type":"Person","name":"Gilberto de Souza"},"reviewRating":{"@type":"Rating","ratingValue":5,"bestRating":5,"worstRating":1},"reviewBody":"Bem localizado próximo ao principal terminal de ônibus e fora da muvuca só centro. Pra quem quer comprar roupa barata é um bom lugar só pesquisar comprei roupas pra minha filha na Lily Kids no Box 74 muito bom atendimento","datePublished":"2019-12-20T17:08:23.123757Z"},{"@type":"Review","author":{"@type":"Person","name":"luiz antonio"},"reviewRating":{"@type":"Rating","ratingValue":4,"bestRating":5,"worstRating":1},"reviewBody":"Do jeito q eu gosto..kkk produtos bom bonito e barato. Vale a pena . Eu recomendo uma passada lá. Ambiente seguro e confortável.","datePublished":"2025-08-15T13:55:56.589993Z"}]}</script>
+</body>
+</html>
